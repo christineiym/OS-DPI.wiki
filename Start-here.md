@@ -20,3 +20,24 @@ Refresh your browser to see results of file changes.
 
 ### [start.js](https://github.com/gbishop/OS-DPI/blob/main/start.js)
 This file can be thought of as the proverbial *main* of the project, pulling together Globals, Rules, Data, State, and various components to form the two main views: welcome, and designing.
+
+## [Designs in Progress](https://github.com/gbishop/OS-DPI/tree/main/Designs%20In%20Progress)
+OSDPI files for incomplete designs currently being developed by AAC researchers. Only added to when a researcher desires help/support on the design from developers or AAC researchers. 
+
+## [Tango Documents](https://github.com/gbishop/OS-DPI/tree/main/Tango%20Documents)
+PDF versions of instructions for AAC researchers on how to use the interface.
+
+## [components](https://github.com/gbishop/OS-DPI/tree/main/components)
+Parts that actually make up the site.
+
+## [docs](https://github.com/gbishop/OS-DPI/tree/main/docs)
+This appears to hold a copy of code used in the last build for easy reference.
+
+## [examples](https://github.com/gbishop/OS-DPI/tree/main/examples)
+Completed examples of designs. Simply load a copy of the relevant OSDPI file into the interface to view and work on the design locally.
+
+## [thinking](https://github.com/gbishop/OS-DPI/tree/main/thinking)
+A folder for experimentation and discussion documents.
+
+## [types](https://github.com/gbishop/OS-DPI/tree/main/types)
+Though not everything is typed, various types utilized in the interface are defined here.
