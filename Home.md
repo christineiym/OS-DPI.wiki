@@ -1,0 +1,1 @@
+This is an initial draft of a developer's guide for contributing to the OS-DPI repository.
