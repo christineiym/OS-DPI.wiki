@@ -1,43 +1,17 @@
-While much of the repository is self-documenting, here is an overview of some key folders and files:
+First things first, we're so glad you are here! We truly appreciate you!
 
-## OS-DPI (Main repository folder)
+This guide is not intended to teach basic web programming concepts or the principles of contributing to a repository. However, it will attempt to clarify expectations for contributing and the architecture of the repository as needed.
 
-### [README.md](https://github.com/gbishop/OS-DPI/blob/main/README.md)
-Read this first for an overview of the main aims and implementation of the project. For more details on how AAC researchers use the project for development, see [the project wiki](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/Actions).
+## Expectations for contributing
+- Be respectful and communicative.
+- Document your work; this is a principle of good communication.
+- We are [committed to accessibility](https://github.com/UNC-Project-Open-AAC/OS-DPI/wiki/About-Project-Open#commitment-to-accessibility). When designing new components, consider their accessibility. We welcome any suggestions for improvement!
+    - New to accessible web development? See [w3.org's great resources](https://www.w3.org/WAI/fundamentals/accessibility-intro/) to help you get started.
+- If you have access to a certain repository fork, work on a branch or create a new fork as needed. If you do not have access, create a new fork and open a pull request.
 
-#### On uhtml versus React versus Angular
-Like it would if it were built with React and Angular, the project follows a hierarchical structure, with components being imported and reused as needed. HTML, JavaScript, and CSS are kept in the same file.
-However, through its use of [uhtml](https://github.com/WebReflection/uhtml), the project has no heavy compilation step before displaying the webpage. This both lightens overhead and enhances debugging, since changes made to files are reflected directly on pages instead of being recompiled to separate files.
-At present, the whole page is reloaded when changes are made, but with a lightweight project, the cost is negligible.
+## Areas for contribution
+- Improving accessibility
+- New AAC features
 
-### [Makefile](https://github.com/gbishop/OS-DPI/blob/main/Makefile)
-When developing, simply run:
-```
-npm install
-npm run start
-```
-Refresh your browser to see results of file changes.
-
-### [start.js](https://github.com/gbishop/OS-DPI/blob/main/start.js)
-This file can be thought of as the proverbial *main* of the project, pulling together Globals, Rules, Data, State, and various components to form the two main views: welcome, and designing.
-
-## [Designs in Progress](https://github.com/gbishop/OS-DPI/tree/main/Designs%20In%20Progress)
-OSDPI files for incomplete designs currently being developed by AAC researchers. Only added to when a researcher desires help/support on the design from developers or AAC researchers. 
-
-## [Tango Documents](https://github.com/gbishop/OS-DPI/tree/main/Tango%20Documents)
-PDF versions of instructions for AAC researchers on how to use the interface.
-
-## [components](https://github.com/gbishop/OS-DPI/tree/main/components)
-Parts that actually make up the site.
-
-## [docs](https://github.com/gbishop/OS-DPI/tree/main/docs)
-This appears to hold a copy of code used in the last build for easy reference.
-
-## [examples](https://github.com/gbishop/OS-DPI/tree/main/examples)
-Completed examples of designs. Simply load a copy of the relevant OSDPI file into the interface to view and work on the design locally.
-
-## [thinking](https://github.com/gbishop/OS-DPI/tree/main/thinking)
-A folder for experimentation and discussion documents.
-
-## [types](https://github.com/gbishop/OS-DPI/tree/main/types)
-Though not everything is typed, various types utilized in the interface are defined here.
+## What's next?
+Head over to [Key Files](https://github.com/christineiym/OS-DPI/wiki/Key-Files) to learn the structure of the repository. Then contribute and spread the word!
