@@ -21,6 +21,12 @@ Refresh your browser to see results of file changes.
 ### [start.js](https://github.com/gbishop/OS-DPI/blob/main/start.js)
 This file can be thought of as the proverbial *main* of the project, pulling together Globals, Rules, Data, State, and various components to form the two main views: welcome, and designing.
 
+#### Designing view components
+- **Toolbar:** Displays common design actions common to at the top.
+- **UI:** The actual AAC interface under development.
+- **Designer:** Tabs for editing the AAC interface.
+- **Monitor:** Displays information for debugging under the AAC interface.
+
 ## [Designs in Progress](https://github.com/gbishop/OS-DPI/tree/main/Designs%20In%20Progress)
 OSDPI files for incomplete designs currently being developed by AAC researchers. Only added to when a researcher desires help/support on the design from developers or AAC researchers. 
 
