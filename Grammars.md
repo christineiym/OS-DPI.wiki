@@ -1,4 +1,6 @@
-These CFGs (Context-Free Grammars) describes various pages.
+These CFGs (Context-Free Grammars) describe various pages.
+
+When applied, they will produce strings that describe the structure of the elements produced. For example, the string "pageStart logger stackStart button button stackEnd pageEnd" describes a page in layout with a logger and a stack for children; the stack, in turn, has two buttons for children that will appear on the page.
 
 ## Overview
 - *V* is the set of variables. They will not appear in the final string produced. 
