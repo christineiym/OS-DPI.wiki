@@ -37,7 +37,7 @@ PDF versions of instructions for AAC researchers on how to use the interface.
 Parts that actually make up the site.
 
 ## [docs](https://github.com/gbishop/OS-DPI/tree/main/docs)
-This appears to hold a copy of code used in the last build for easy reference.
+The published build resides in this folder.
 
 ## [examples](https://github.com/gbishop/OS-DPI/tree/main/examples)
 Completed examples of designs. Simply load a copy of the relevant OSDPI file into the interface to view and work on the design locally.
